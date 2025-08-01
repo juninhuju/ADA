@@ -1,0 +1,65 @@
+html {
+    background-color: rgba(255, 228, 196, 0.521);
+    color: rgb(116, 14, 14);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+}
+
+nav {
+    display: flex;
+    background-color: rgb(243, 160, 160);
+    justify-content: space-around;
+    padding: 5px;
+    width: 220px;
+    position: fixed;
+}
+
+h2 {
+    text-align: center;
+    color: rgb(116, 14, 14)
+}
+
+img {
+    display: flex;
+    height: 300px;
+    width: 240px;
+    display: flex;
+    justify-self: center;
+}
+
+figcaption {
+    display: flex;
+    justify-self: center;
+    font-style: italic;
+    font-size: small;
+    margin: 15px;
+}
+
+p {
+    margin: 18px;
+}
+
+#p1 {
+    margin: 18px;
+    text-align: center;
+}
+
+
+.caixalateral {
+    position:fixed;
+    width: 160px;
+    height: 130px;
+    top: 230px;
+    right: 50px;
+    padding: 1px;
+    background-color: rgba(192, 69, 69, 0.301);
+    border: 2px solid rgba(53, 0, 0, 0.76);
+    margin-right: 30px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    font-size: 12px;
+    font-style: italic;
+}

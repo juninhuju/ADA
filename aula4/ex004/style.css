@@ -1,0 +1,144 @@
+html {
+    font-family: Arial, Helvetica, sans-serif;
+    height: auto;
+    width: auto;
+    color: rgb(190, 214, 223);
+    background-color:rgb(11, 36, 71);
+    margin: 0;
+}
+.grid-container {
+    display: grid;
+    grid-template-areas:
+        "header header header"
+        "nav main aside"
+        "footer footer footer";
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-rows: 2rem 1fr 2rem;
+    gap: 1px;
+    min-height: 100vh;
+    margin: 0;
+}
+.flexcenter {
+    display: flex;
+    align-items: center;
+    
+}
+nav, aside {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(25, 55, 109);
+    grid-area: nav;
+}
+.link {
+    margin-top: 20px;
+    font: 8px;
+    color: rgb(165, 215, 232);
+}
+header {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(87, 108, 188);
+    grid-area: header;
+    align-items: center;
+}
+main {
+    display: flex;
+    background-color: rgb(11, 36, 71);
+    grid-area: main;
+    flex-direction: row;
+    gap: 10px;
+    padding-top: 60px;
+}
+aside {
+    background-color: rgb(25, 55, 109);
+    grid-area: aside;
+}
+footer {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(87, 108, 188);
+    grid-area: footer;
+    align-items: center;
+}
+p {
+    margin: 8px;
+    text-align: justify;
+}
+#tituloMateria {
+    position: absolute;
+    transform: translateX(-50%);
+    left: 50%;
+    align-self: flex-start;
+    margin-top: -2rem;
+    text-align: center;
+}
+div {
+    align-self: flex-start;
+    margin-top: 1rem;
+}
+body{
+    margin: 0;
+}
+@media (max-width: 768px) {
+
+  .grid-container {
+    grid-template-areas:
+      "header"
+      "nav"
+      "main"
+      "aside"
+      "footer";
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    padding: 0;
+    margin: 0;
+    color:rgb(255, 255, 255);
+    font-size: 130%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  header, nav, main, aside, footer {
+    padding: 10px;
+  }
+  h1, h2 {
+    text-align: center;
+    font-size: 1.5rem;
+  }
+  p {
+    font-size: 1rem;
+  }
+  .link {
+    display: inline-block;
+    font-size: 0.9rem;
+    margin: 6px;
+    text-align: center;
+  }
+  main {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+  }
+  div {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  #tituloMateria {
+    position: static;
+    margin: 20px auto;
+    transform: none;
+    width: 100%;
+  }
+  nav, aside {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  nav {
+    margin-top: 60px;
+  }
+  header {
+    position: fixed;
+    width: 100%;
+    padding: 0;
+  }
+}

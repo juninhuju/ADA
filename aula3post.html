@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get</title>
+    <style> 
+    section{
+            background-color: #e9f5ff;
+            margin-bottom: 25px;
+            padding: 20px;
+            border: 1px solid #b3d9ff;
+            border-radius: 5px;
+        }
+        </style>
+</head>
+<body>
+    <form method="post" action="https://httpbin.org/post">
+    <section>    
+        <label for="name">Nome:</label>
+        <input type="text" id="name" name="nome" required>
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade" name="idade" min="18" required>
+        <label for="telefone" >Telefone:</label>
+        <input type="text" id="telefone" name="telefone" pattern="[0-9]{2}-[9]{1}[0-9]{4}-[0-9]{4}" placeholder="11-9999-9999">
+        <label for="genero" >Gênero:</label>
+        <input type="radio" name="genero" value="Masculino" placeholder="Masculino" checked> Masculino
+        <input type="radio" name="genero" value="Feminino" placeholder="Feminino" required> Feminino
+    </section>
+    <div>
+        <section>
+            <label for="hobbies" name="hobbies" >Lista de hobbies:</label>
+            <input type="checkbox" class="hobbies" placeholder="esporte"> Esporte
+            <input type="checkbox" class="hobbies" placeholder="video game"> Video Game
+            <input type="checkbox" class="hobbies" placeholder="ler"> Ler
+            <input type="checkbox" class="hobbies" placeholder="pintura"> Pintura
+            <input type="checkbox" class="hobbies" placeholder="cozinhar"> Cozinhar
+            <input type="checkbox" class="hobbies" placeholder="assistir tv"> Assistir TV
+            <input type="checkbox" class="hobbies" placeholder="passear"> Passear
+        </section>
+        <section>
+            <label for="cor" name="cor" >Cor preferida:</label>
+            <input type="checkbox" class="cor" placeholder="azul"> Azul
+            <input type="checkbox" class="cor" placeholder="verde"> Verde
+            <input type="checkbox" class="cor" placeholder="branco"> Branco
+            <input type="checkbox" class="cor" placeholder="amarelo"> Amarelo
+            <input type="checkbox" class="cor" placeholder="preto"> Preto
+            <input type="checkbox" class="cor" placeholder="vermelho"> Vermelho
+            <input type="checkbox" class="cor" placeholder="rosa"> Rosa
+        </section>
+    </div>
+        <div>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+</body>
+</html>
